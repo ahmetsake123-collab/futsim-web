@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-11-23T06:17:47.553736+00:00",
+  "run_utc": "2026-11-30T06:31:31.653163+00:00",
   "method": "At least 100 next-match chronological walk-forward tests; 2025/26 prehistory, 2026/27 out-of-sample. After each prediction error, adjust using past ONLY; same-day excluded.",
   "source_results": "https://github.com/openfootball (public domain)",
   "source_corners": "https://github.com/oladeeayo/open-matchday (informational non-commercial, attribution)",
   "training_matches": 2156,
-  "available_test_matches": 761,
-  "extra_current_matches_from_attributed_source": 761,
+  "available_test_matches": 806,
+  "extra_current_matches_from_attributed_source": 806,
   "iterations": 500,
   "final_temperature": 0.8875,
   "goal_factors": {
@@ -28,13 +28,13 @@
   },
   "improved_over_baseline_brier": true,
   "corners": {
-    "n": 560,
-    "brier": 0.23582,
-    "baseline_brier": 0.24282,
-    "mean_absolute_corner_error": 2.672,
-    "actual_over85_frequency": 0.616,
+    "n": 606,
+    "brier": 0.23548,
+    "baseline_brier": 0.24181,
+    "mean_absolute_corner_error": 2.696,
+    "actual_over85_frequency": 0.619,
     "predicted_over85_mean": 0.592,
-    "source_matches": 760,
+    "source_matches": 806,
     "examples": [
       {
         "date": "2026-08-28",
@@ -85,65 +85,65 @@
         "baseline_brier": 0.11704
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-11-28",
         "league": "Serie A",
-        "home": "sassuolo",
+        "home": "internazionale",
         "away": "genoa",
-        "total_corners": 8,
-        "actual_over85": 0,
-        "pred_over85": 0.5916,
-        "pred_total": 9.55,
-        "brier": 0.34997,
-        "baseline_brier": 0.35614
+        "total_corners": 11,
+        "actual_over85": 1,
+        "pred_over85": 0.5564,
+        "pred_total": 9.2,
+        "brier": 0.19679,
+        "baseline_brier": 0.15757
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-11-28",
+        "league": "Serie A",
+        "home": "torino",
+        "away": "lazio",
+        "total_corners": 11,
+        "actual_over85": 1,
+        "pred_over85": 0.5479,
+        "pred_total": 9.12,
+        "brier": 0.20443,
+        "baseline_brier": 0.15757
+      },
+      {
+        "date": "2026-11-28",
         "league": "Süper Lig",
-        "home": "erzurumspor",
-        "away": "goztepe",
+        "home": "gaziantep",
+        "away": "amedspor",
         "total_corners": 10,
         "actual_over85": 1,
-        "pred_over85": 0.5376,
-        "pred_total": 9.02,
-        "brier": 0.21379,
-        "baseline_brier": 0.173
+        "pred_over85": 0.501,
+        "pred_total": 8.68,
+        "brier": 0.24895,
+        "baseline_brier": 0.18778
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-11-28",
         "league": "Süper Lig",
-        "home": "kasimpasa",
-        "away": "alanyaspor",
-        "total_corners": 5,
+        "home": "samsunspor",
+        "away": "genclerbirligi",
+        "total_corners": 6,
         "actual_over85": 0,
-        "pred_over85": 0.5973,
-        "pred_total": 9.61,
-        "brier": 0.35679,
-        "baseline_brier": 0.34114
-      },
-      {
-        "date": "2026-11-22",
-        "league": "Süper Lig",
-        "home": "konyaspor",
-        "away": "besiktas",
-        "total_corners": 5,
-        "actual_over85": 0,
-        "pred_over85": 0.574,
-        "pred_total": 9.37,
-        "brier": 0.32953,
-        "baseline_brier": 0.34114
+        "pred_over85": 0.6159,
+        "pred_total": 9.81,
+        "brier": 0.3793,
+        "baseline_brier": 0.32111
       }
     ],
     "warning": "Noncommercial attribution dataset; corner forecasts uncertain and do not imply positive betting value."
   },
-  "corner_records_matched": 760,
+  "corner_records_matched": 806,
   "corner_coverage_status": {
-    "Premier League": 108,
-    "Bundesliga": 89,
-    "La Liga": 126,
-    "Serie A": 117,
-    "Ligue 1": 97,
-    "Eredivisie": 117,
-    "Süper Lig": 106
+    "Premier League": 114,
+    "Bundesliga": 96,
+    "La Liga": 134,
+    "Serie A": 124,
+    "Ligue 1": 105,
+    "Eredivisie": 121,
+    "Süper Lig": 112
   },
   "calibration_bins": [
     {
