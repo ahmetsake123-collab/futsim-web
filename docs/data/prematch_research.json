@@ -1,212 +1,89 @@
 {
-  "fetched_at_utc": "2026-11-30T06:33:06.154474+00:00",
+  "fetched_at_utc": "2026-12-07T17:02:05.901852+00:00",
   "source": "Google News RSS search headlines",
   "usage": "News headlines are not validated articles. Never modify winning probabilities or claim verified injuries using headlines alone.",
   "searched_matches": 14,
   "results": [
     {
-      "date": "2026-11-30",
-      "home": "rcd espanyol de barcelona",
-      "away": "getafe",
+      "date": "2026-12-07",
+      "home": "venezia",
+      "away": "sassuolo",
+      "league": "Serie A",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Venezia's Davide Nicola demands concreteness against Sassuolo - 懂球帝",
+          "source": "懂球帝",
+          "published_at": "2026-12-06T23:17:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UYVBmS3RETzZpbkJlVW52Z3NFaXpmRWJvaUhqcXRyRG0wZGVmcWl1MUhDdG1JSWI0a2xwNEtucDZKQjhuOTdubTJITHdqS0E?oc=5",
+          "headline_tags": [],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "home": "fiorentina",
+      "away": "cagliari",
+      "league": "Serie A",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "PREVIEW | Fiorentina vs Cagliari: team news, lineups, predictions (Serie A 07/12) - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "published_at": "2026-12-06T03:15:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanhoS2o1VU9OcWNnZl9sNkFwb0d2VW15TmdfaFRxQjNEajFoT3QteFdDWjRpcmx0dDFKalNUcDJTalNKdUdRTEtaVzhmckh0dlluT1ZoSXZJdWxEN3Y1QWdaOW1GTDBXX01ncVZkQ2tleWNXcUFQY1F1a0JUN2pLT1FjLXhwR3d6b29mVEdRZGZVMm0yVVE?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Vanoli: De Gea Trains Ahead of Cagliari, Atta Impresses for Fiorentina - 懂球帝",
+          "source": "懂球帝",
+          "published_at": "2026-12-05T18:33:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9waU5iMGhIUnFlNFE3Z0ZrajBnYXh2bzhDY1RldnNaUGFaS0c1WHdTOUlxMmpmNHBVejN3a1NOY2owdTRQS0ttLV9jU1VYN0U?oc=5",
+          "headline_tags": [],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "home": "rayo vallecano",
+      "away": "athletic club",
       "league": "La Liga",
       "headline_count": 0,
       "headlines": []
     },
     {
-      "date": "2026-11-30",
-      "home": "lecce",
-      "away": "atalanta",
+      "date": "2026-12-11",
+      "home": "udinese",
+      "away": "frosinone",
       "league": "Serie A",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Raspadori joins Atalanta injury list for trip to Lecce - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "published_at": "2026-11-29T17:18:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORFR1UWgzVFZpU0RNUHE2MEdmbGVoSkxlbzlQb3F1SWlRR3AxcmZxdnliMHJHZl9vUjg0bFlDVG5JOEVweXU2OURKdEEyYmNDcC11MUhXb3Vld0JKSi02b3pwQUtkZUN1VEVodlFaWE9DVG9jT1FnT00yTmk1MzBZSTNkaUZPUGsxS0ZyelhsRW9UWmtycFVB?oc=5",
-          "headline_tags": [
-            "injury"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Lecce-Atalanta preview: Lecce arrive with three absences - Tu Futbolero",
-          "source": "Tu Futbolero",
-          "published_at": "2026-11-29T19:49:47+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFBHeURYc1RQRkx1U2NXdzJPRWdCZ1I3TTYzMnB0c1VLQllyWXNXQm1Pc2lUZ01tdWFoay1kNzRCUmFlZjhkLW1YcGhydEVPeEZLa1dJc2pZU3dZLUs2WWJGc1JqRm9hLWhjZndjQ0R2M1B1LUtfZVdjeDVQZWdGRlVMQWstMUt3U3NIdVFBTXhNTm5oZDVJaWpoSkJkRVk?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        }
-      ]
+      "headline_count": 0,
+      "headlines": []
     },
     {
-      "date": "2026-11-30",
-      "home": "cagliari",
-      "away": "milan",
-      "league": "Serie A",
-      "headline_count": 2,
-      "headlines": [
-        {
-          "headline": "Preview: Cagliari vs AC Milan - prediction, team news, lineups - Sports Mole",
-          "source": "Sports Mole",
-          "published_at": "2026-11-28T12:06:24+00:00",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1dtZzhzRWpyNlU4VlVKRW1fTTBwSUx1ZVlKeGo1VGlRaUU5M1VTUWEtcHZPWGJLRnlsTmFjNVFlTktPSVBJRlNYWlRJX3RyRTlBdkxUSnU3OWZYRmJVeFRoTThZdl9lcE1oVnptOXlIRnVjdzRDbnpmS01ISkZ0S2cyd2UwNk5vUTVqZmhvaXlENEF1X0taNWhLSWVyMVBmWldLREJ4NkpuX1pEZ2lxYktaUFZXWWc?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "TIME MACHINE: CAGLIARI vs. AC MILAN - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "published_at": "2026-11-28T16:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmNrRi1aUzdfcnFseWVXZ1J6aWFJTGRXSll3VUJiN3JlbTVJUFQ0WkZIUndoOVJDU1V5dmRVdXJ1VklkMGczYnBISzhwMlFieXpCWng0dS04MUc3MVd4Z3duODJJLTVFeG11cFROZ3NDVkdaNnpSZEl1RFdqSGI0TmRidjctMTgyQjQ0?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        }
-      ]
+      "date": "2026-12-11",
+      "home": "aj auxerre",
+      "away": "toulouse",
+      "league": "Ligue 1",
+      "headline_count": 0,
+      "headlines": []
     },
     {
-      "date": "2026-11-30",
-      "home": "goztepe",
-      "away": "trabzonspor",
-      "league": "Süper Lig",
-      "headline_count": 6,
-      "headlines": [
-        {
-          "headline": "Trabzonspor Faces Yellow Card Risk Ahead of Goztepe Trip - cwibc.co.id",
-          "source": "cwibc.co.id",
-          "published_at": "2026-11-22T15:47:57+00:00",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XZEhMTFVpZWgxZWFXb0NFUU82eWw2Tk1WajhRTzdQSXA1aktHcFJHOXhnU3Rud1Z2M0hUWWVVaHZTZ2lpUjZqYXBuRnl1S19kdWxiQ1B0dl9lY2owTFJGRmdqNGJHU25xUnhF?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Goztepe vs Trabzonspor Prediction, Betting Tips, Team News - 30 November 2026 - Betfred Insights",
-          "source": "Betfred Insights",
-          "published_at": "2026-11-29T13:24:19+00:00",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazlKcHJ0RXZYVmo0VXp2SHBJV2ZsdmRObVJBRkd2UXI2N0o3WXNMXzE0Tlc5UXluMk1SUkhFX0pvYUlqalpVUnMxb1c4Zmxwak10YVU0Qy1Jc1FPeVFveC1yVVZyT0hINDdjS1VmNk91Z0pLZ3RHQkV0ajM0SHdZazU0NVEzbmZtRnNYOXk2LXExbEJwdzk4TUNwTFZVNnllT3hrZnYxQndiekJtbXQzZXUxWFpoMFE?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Preview: Goztepe SK vs Trabzonspor - prediction, team news, lineups - Sports Mole",
-          "source": "Sports Mole",
-          "published_at": "2026-11-28T13:00:20+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcWdsbWo3R1NxR01KaDR0TDlBWFBDRGs2a2xMMW83ZWtmRkR5Y2Rvc1hMMTJodHZjSEpKQXpUV1hnNlNqU1FVNmZkWmdRWU92eDdSc3dSWmFwSmw3Rkc3eU84T3FQTTUzOUZfdFA2TGZsMDNyci1Sa2xxVGVneGhiWTBzX0xicEZ4R3Y2NzJJRjFxMzF1ODFQalNXR056SFAxVW1TSk04UFVxLU9oeWhLZUpYOUY0Nm1Ca1lTbmNxeVg?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Göztepe vs Trabzonspor: Preview, h2h as Onuachu chases a goal - Soccernet.ng",
-          "source": "Soccernet.ng",
-          "published_at": "2026-11-29T16:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOczlOYk5Rdi1wRUlod19SdXoycXFtUmFZWHdWa00xQ2JXMXY5NEpHdmFSdzZuT1d5Yll3VU55NWhmaXl2UHJ4SHdrOE9tRlZmTDVaSXJYeXZDT1RxXzBpLW5WaFYtSjdoUzZDS2NnUGxGQmFVUk1tN244M1pLNHdSdzk3OFNKMTk4YTBjcTBjbw?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Goztepe vs Trabzonspor prediction and betting tips 30 November 2026 - Dailysports",
-          "source": "Dailysports",
-          "published_at": "2026-11-29T20:59:19+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORlNKZnZZZXctVFltZlloTmE3X0JzMlNLOWxyM2VtbTl2TWpwUEVzcFdCUTdMQVVhSExDcnNWbVVrbHdYNHRremd0QjhtRl8wLXJKTFFSUS1sYXFBSWlyUHV1ZUQ0cVBMdnVUQnZmMDhIRmcwZnJlYndyTzJ4RmpXT0puSURob01IdTNjdGxCYzhJX0liek95RVkyN2JiRDZicDM4eDRmVUoxLVdycGVSdkpOR1d4Uzc5bXBZNnZoUzJjdjg?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Göztepe vs Trabzonspor prediction: team news, lineups, expert analysis - RatingBet",
-          "source": "RatingBet",
-          "published_at": "2026-11-28T19:42:10+00:00",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0NiWDU2MkVnMUNGdDQ0MzNrT2JXbVlYOTNVQ1ZWcGJXdE9xMXlpQXVOTGt3bjBFZ0ZQVW95Ymc5eFk0b3gwTmpSSFhkOFpGYURaNzk0SVdSVFpGUGduUFBidFRMOWUzTHZKNHRLcmd1TXQ0ZVZyMEdCVlBnWEZBSGIxSXlQLUdZd1RJVmJkWXh6QnpCZW53bzVod1ByX0R2WlJGaw?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "home": "besiktas",
-      "away": "galatasaray",
-      "league": "Süper Lig",
+      "date": "2026-12-12",
+      "home": "fulham",
+      "away": "brentford",
+      "league": "Premier League",
       "headline_count": 1,
       "headlines": [
         {
-          "headline": "Preview: Besiktas vs Galatasaray - prediction, team news, lineups - Sports Mole",
-          "source": "Sports Mole",
-          "published_at": "2026-11-28T12:57:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVBNbTRTVlNxNWxlZFNWUU8yOUhseUdJOEVsTzYtTWtsWkFEVUYtQlRRUmhRd1ozTndvZ3lHQmtMakZQOW81bGVoVUpOTkFDUXpNeHdwWUk5eEhtNUdkTlctZmdGemlyZ0dSbi01TDM4by03eVl2OW8zc3hlNHRzaWdSMlFkTWRsZWxkY1hzSmk5TzJkRXhnbHp1UWF1NVhQTzNieEQ5RUh1TE9iclozRy1tM0VxYi1wdXVz?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "home": "coventry",
-      "away": "ipswich",
-      "league": "Premier League",
-      "headline_count": 6,
-      "headlines": [
-        {
-          "headline": "PREVIEW | Coventry City vs Ipswich Town: team news, lineups, predictions (Premier League 01/12) - Yahoo Sports",
-          "source": "Yahoo Sports",
-          "published_at": "2026-11-29T19:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVhXTFhKZVVQZUpaLVZ4eFZpanJOVjRkMlZJNVdCU2lTdEVwRXpJSVVOSVF2SVJSZWtOeDRldkw1SkQ3ZllpS3U3RllLamRiMUtvSzhZcUplSHpENENNRHN6NkdWcXNjZU9mSDNNc09jLXRSUVk0cjc1UEZiUUxpWE56NWRtd1AxOVoyV19pVElUQQ?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Coventry City vs Ipswich Town Betting Tips: Prediction & Lineups - Squawka",
+          "headline": "Fulham vs Brentford Betting Tips: Prediction & Lineups - Squawka",
           "source": "Squawka",
-          "published_at": "2026-11-29T14:01:16+00:00",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3pCT1pLUHdxcGNtV2pxVWdSdFQ4VkJNdU5uTlM4WTVhUE92U0p2SEJ4VUtTbVhLS3JfSVRKV0JXbkdpS1hUNFhnSmxMNVNBTkpBa0lzcFVzeGRQcFZNTi0wak41SWU0ckpaQ1FZOTVNeklCS3pZMV90TlZqdDNaQUpubnRodTV5WFo4OVFzdHNja2JDeEJYTGlKRkhPX2ZFaTdrbmxmbTRUX2ZWYW9LdzdLN1dOUQ?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Coventry vs Ipswich preview: both sides on 12 points - Dave.Sport",
-          "source": "Dave.Sport",
-          "published_at": "2026-11-30T05:30:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41ejVFZF9IakY0dXQ5MXhrYklaYmJySWhWRjBQeDE0OVpnS1Nra1R4bWNrMFg2MVZJU2NmZVRVSkZwclhCWHA5Y3dJaDhBSXJCOEdoT3NDclVaWkhJMDdkVC1OcG9tMmxFdk1BdXJPNU9hWnVC?oc=5",
-          "headline_tags": [],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Preview: Coventry City vs Ipswich Town - prediction, team news, lineups - Sports Mole",
-          "source": "Sports Mole",
-          "published_at": "2026-11-29T23:16:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2RWZUY2SUMtdktlMFFuYU8tTUhsemhVRm5KdGd1OVRRWEk1SklvMHUwQVdiMDlqMVBiMFlYaWpqd1VWYmVBWHJTUVRhX0VnYTFYTGd6Vm1heDdna3k1UVpUWUUzUFZ5NWhqVTJXSjFzeDhSMUxxV2lEMkhPY0h1VWJOUjRzQ3dRLUhERG5vdFBFRFlsbkh4cFNFSmx5cnoza3o1aEVOekIyQ3dwa2ptaXVrQ1AwNlN5c1FkMg?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "Coventry City vs Ipswich Town Preview, prediction, injury news & lineups | Premier League 2026-27 - Khel Now",
-          "source": "Khel Now",
-          "published_at": "2026-11-29T14:28:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalp3ZXhEbWZkRHFCWlhXMVEtSGNWdTk2SkhtWFJWbVg2WGNnVzFERmxrTnIxVldqeFVNenRCejRERjlnc3ZzemZjMXVLRk5SRUk0ejdfcWEzVElFNmJkY2Ryd2JuX1VlOGprLTBNZmVMeXhjd2ZSX2lYd0xOTzlJN3k5d2pHRGxObTg0Ym1pNF9rQQ?oc=5",
-          "headline_tags": [
-            "injury",
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        },
-        {
-          "headline": "PREVIEW | Coventry City vs Ipswich Town: team news, lineups, predictions (Premier League 01/12) - playmakerstats.com",
-          "source": "playmakerstats.com",
-          "published_at": "2026-11-29T20:05:40+00:00",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcUpNVFhLcVNydWZzbG1zRUFlcnFaRVFHQUgtNjF6d09DdlhnZFNGOUlNdktXOHhydE5PWnpHcDN0M1JHTHpJZFlDUzh0bEFOUFZnUDVsa2xBVHN5ZEVPbDNpd3lmSTVncmtIQkZ1U21TRzJTMDhTTXFFMlhLT0VfcjdrSUs5NTVCRHZrYnhmSDZUc0xac2ZQQTl5Tml1SjU4UklodGZsWnY4OEdxSG1uTUc0U2VyOElUa2Mza3J0Y3dUVFBUMWRPck5rSTA?oc=5",
+          "published_at": "2026-12-06T16:31:09+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnAyR2doNnNXLUNINVVDRk1CWnlHbDJ0SnZzblZxdjFYWnB3Y0k3NWxmUzVRenpnSE5DdnFQR1ZvTE8yTGt6Tkl3c3drMG1oWW1RdnFuajk1NnhJbG1hT3BGTGJWOEVMUjFCLWY1SUF4VXpkLTRqMjN3NzlqQWt1TXEtMlhONl91WlhMbzFvRlVILXdNaHVpdW5Fc3BMdFllblI2WWVpZW0?oc=5",
           "headline_tags": [
             "rotation"
           ],
@@ -215,91 +92,52 @@
       ]
     },
     {
-      "date": "2026-12-02",
-      "home": "chelsea",
-      "away": "crystal palace",
+      "date": "2026-12-12",
+      "home": "ipswich",
+      "away": "newcastle united",
       "league": "Premier League",
       "headline_count": 0,
       "headlines": []
     },
     {
-      "date": "2026-12-02",
-      "home": "hull city",
-      "away": "nottingham forest",
-      "league": "Premier League",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-02",
+      "date": "2026-12-12",
       "home": "liverpool",
-      "away": "sunderland",
-      "league": "Premier League",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Liverpool vs Sunderland Betting Tips: Prediction & Lineups - Squawka",
-          "source": "Squawka",
-          "published_at": "2026-11-29T14:00:17+00:00",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjNYLWdQVmh0c1hIYU43N2NWS3hZMWZTSmlQTGo1cUxkZjBLRWFkLWxNV1RGSklGZ3NZVk5SRGFBX3pkYXYzdzN4TDVGcEIwSkpiZWdtMUZ3M1NVX1o2WndGQ2pCdnhfSnprYzFmM2JMc3Q3R3pFbXRyNmhNV3llUmlaSndubTF3Um9BXzM1UDUzTFZFa0RqVkpVNXh4WWVVaWdWMUZTM1hUX3FYR1E?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "home": "manchester city",
       "away": "leeds united",
-      "league": "Premier League",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-02",
-      "home": "aston villa",
-      "away": "everton",
-      "league": "Premier League",
-      "headline_count": 1,
-      "headlines": [
-        {
-          "headline": "Aston Villa vs Everton Betting Tips: Prediction & Lineups - Squawka",
-          "source": "Squawka",
-          "published_at": "2026-11-29T14:00:19+00:00",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXpiOTNZeVQ2a2FOTmZFMGJheDhzQXNqZExSaURrakU5emhMVzQzU1Y0VHo4NE8zcmJTTmg4dURTWGc5OVhaMXhPaXBtRlpvQVpJaGN2aURoWHY4alV3MzdaOVVrRTNuSUNES1RZaHpWVkFmd1N1cVpwamU1QjQtVXRsa1hMdTBEQlhCN3ZLcWZheG51MS1pY21mS3NhYTRQMmtzUzJEalRHdHBW?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
-          "verification": "headline_only_not_confirmed"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "home": "bournemouth",
-      "away": "brighton hove albion",
-      "league": "Premier League",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-02",
-      "home": "brentford",
-      "away": "arsenal",
-      "league": "Premier League",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-02",
-      "home": "newcastle united",
-      "away": "manchester united",
       "league": "Premier League",
       "headline_count": 0,
       "headlines": []
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "home": "sevilla",
+      "away": "malaga",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "home": "kasimpasa",
+      "away": "goztepe",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "home": "hamburger",
+      "away": "schalke 04",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "home": "elche",
+      "away": "sevilla",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "home": "corum",
+      "away": "amedspor",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "home": "manchester city",
+      "away": "chelsea",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }
