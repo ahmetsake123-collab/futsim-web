@@ -1,89 +1,77 @@
 {
-  "fetched_at_utc": "2026-12-07T17:02:05.901852+00:00",
+  "fetched_at_utc": "2026-12-14T22:42:22.014026+00:00",
   "source": "Google News RSS search headlines",
   "usage": "News headlines are not validated articles. Never modify winning probabilities or claim verified injuries using headlines alone.",
   "searched_matches": 14,
   "results": [
     {
-      "date": "2026-12-07",
-      "home": "venezia",
-      "away": "sassuolo",
-      "league": "Serie A",
+      "date": "2026-12-14",
+      "home": "hull city",
+      "away": "tottenham hotspur",
+      "league": "Premier League",
       "headline_count": 1,
       "headlines": [
         {
-          "headline": "Venezia's Davide Nicola demands concreteness against Sassuolo - 懂球帝",
-          "source": "懂球帝",
-          "published_at": "2026-12-06T23:17:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UYVBmS3RETzZpbkJlVW52Z3NFaXpmRWJvaUhqcXRyRG0wZGVmcWl1MUhDdG1JSWI0a2xwNEtucDZKQjhuOTdubTJITHdqS0E?oc=5",
-          "headline_tags": [],
+          "headline": "Roberto De Zerbi confirms Tottenham Hotspur injury return ahead of Hull City clash - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "published_at": "2026-12-10T21:55:24+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX3ZHWkxhTDJ6dEdzM2YxTHpDVGdNRWtxN2dGazllREtFdTFXLXZEMDlSLV93bk10MkZYb05jVFhLY3NRNHd3NmdPNWk4RGF4Ull3NnpHZ1hXeUV6UnI5d0RxbDdWRVRvRnltTnlKV3JvU3pMdVBnVFBkanRMVDg3Z0ItZk1PdlFwcENIanRmZTdGVUp3aGcwdDcyZDY?oc=5",
+          "headline_tags": [
+            "injury"
+          ],
           "verification": "headline_only_not_confirmed"
         }
       ]
     },
     {
-      "date": "2026-12-07",
-      "home": "fiorentina",
-      "away": "cagliari",
+      "date": "2026-12-14",
+      "home": "rcd espanyol de barcelona",
+      "away": "celta",
+      "league": "La Liga",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-14",
+      "home": "atalanta",
+      "away": "genoa",
       "league": "Serie A",
       "headline_count": 2,
       "headlines": [
         {
-          "headline": "PREVIEW | Fiorentina vs Cagliari: team news, lineups, predictions (Serie A 07/12) - Yahoo Sports",
+          "headline": "PREVIEW | Atalanta vs Genoa: team news, lineups, predictions (Serie A 14/12) - Yahoo Sports",
           "source": "Yahoo Sports",
-          "published_at": "2026-12-06T03:15:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanhoS2o1VU9OcWNnZl9sNkFwb0d2VW15TmdfaFRxQjNEajFoT3QteFdDWjRpcmx0dDFKalNUcDJTalNKdUdRTEtaVzhmckh0dlluT1ZoSXZJdWxEN3Y1QWdaOW1GTDBXX01ncVZkQ2tleWNXcUFQY1F1a0JUN2pLT1FjLXhwR3d6b29mVEdRZGZVMm0yVVE?oc=5",
+          "published_at": "2026-12-13T03:10:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU2FqV0lnU0dRdU5nREc4RjU3X3JnbzB2R3kwWVJiZzhRUU52azdJV255MnZ3UkNvTXdtVkNQYmVmTmlGNHBzb0dRd3BOX2E3YTh5SlRXS09JbVlHYnpNUGowOXI0YUUzUEJkcVgwaHlnMkg1czBiMTBuTjBodXk2S2RZQ2pLRi1nbjVXNC1GSQ?oc=5",
           "headline_tags": [
             "rotation"
           ],
           "verification": "headline_only_not_confirmed"
         },
         {
-          "headline": "Vanoli: De Gea Trains Ahead of Cagliari, Atta Impresses for Fiorentina - 懂球帝",
+          "headline": "Atalanta face December run of Lazio, Riga, Genoa, Mjällby and Napoli under Sarri - 懂球帝",
           "source": "懂球帝",
-          "published_at": "2026-12-05T18:33:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9waU5iMGhIUnFlNFE3Z0ZrajBnYXh2bzhDY1RldnNaUGFaS0c1WHdTOUlxMmpmNHBVejN3a1NOY2owdTRQS0ttLV9jU1VYN0U?oc=5",
-          "headline_tags": [],
+          "published_at": "2026-12-05T06:19:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45UlZBSGcxX1lYNkdZdy1IbTlFQm5Ed3pVT1FIUGp4U2dYZWotYWlUSkZ5SlphaTNYNy1DQzY2WFlXb3BNZ2VmaTNFTVpHS2M?oc=5",
+          "headline_tags": [
+            "form"
+          ],
           "verification": "headline_only_not_confirmed"
         }
       ]
     },
     {
-      "date": "2026-12-09",
-      "home": "rayo vallecano",
-      "away": "athletic club",
-      "league": "La Liga",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-11",
-      "home": "udinese",
-      "away": "frosinone",
+      "date": "2026-12-14",
+      "home": "juventus",
+      "away": "monza",
       "league": "Serie A",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-11",
-      "home": "aj auxerre",
-      "away": "toulouse",
-      "league": "Ligue 1",
-      "headline_count": 0,
-      "headlines": []
-    },
-    {
-      "date": "2026-12-12",
-      "home": "fulham",
-      "away": "brentford",
-      "league": "Premier League",
       "headline_count": 1,
       "headlines": [
         {
-          "headline": "Fulham vs Brentford Betting Tips: Prediction & Lineups - Squawka",
-          "source": "Squawka",
-          "published_at": "2026-12-06T16:31:09+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnAyR2doNnNXLUNINVVDRk1CWnlHbDJ0SnZzblZxdjFYWnB3Y0k3NWxmUzVRenpnSE5DdnFQR1ZvTE8yTGt6Tkl3c3drMG1oWW1RdnFuajk1NnhJbG1hT3BGTGJWOEVMUjFCLWY1SUF4VXpkLTRqMjN3NzlqQWt1TXEtMlhONl91WlhMbzFvRlVILXdNaHVpdW5Fc3BMdFllblI2WWVpZW0?oc=5",
+          "headline": "Preview: Juventus vs Monza - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-12T11:16:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlliaGpWejhJdGFSNS05VmdOQm96VGRQM3pVdFhLUVdzY2ZoWDRZOWtheHE0emR0MzdDeEpBOHdVT0pMWVp4bkVaUXVSeXRabzlPMHFNZV9JVE5zOHFLLWh4WHF0TlI5MHM2a29iWkV0TExnWkVvVTZMWU01WW1ybXdlU2RJR3RQeWFSUkh5S0R5VUFLaFBKVW83YWVUdmhmaWNNX3lvS1FOZFZZNm9adUF2WQ?oc=5",
           "headline_tags": [
             "rotation"
           ],
@@ -92,52 +80,125 @@
       ]
     },
     {
-      "date": "2026-12-12",
-      "home": "ipswich",
+      "date": "2026-12-14",
+      "home": "gaziantep",
+      "away": "besiktas",
+      "league": "Süper Lig",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Preview: Gaziantep vs Besiktas - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-13T00:28:34+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdlFQZHlvZk5nLUVHaW1hTnNxOXFpYVBzMm1yeHlDM3J3RDZJRWpNOVNBX0lHTEczdXAzcTI4WXZMYWM0dGEyWDJzYmNSeVZ1R3ZwX19JMHJVRFJzWmJYdGFMWEV4ZU1zR2tKa0JqbGNkckN0N0UtdUs2LTNKVk5ncm5ydzVuVWk0Vl91UXBlNERvQkxmUXRLWS14ZkNxUGZpZ3JaYS1vVDM0OTJjZGNNSGxB?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "home": "bayern munich",
+      "away": "werder bremen",
+      "league": "Bundesliga",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-18",
+      "home": "frosinone",
+      "away": "lazio",
+      "league": "Serie A",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Frosinone's Alvini to attend Rome derby live before facing Lazio - 懂球帝",
+          "source": "懂球帝",
+          "published_at": "2026-12-12T20:32:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51OEZiZDFCZ0xQamU2TG96NXZDSl9lYnpLNFVlNThmR1ZlcW9oSnJIR2JLNE5vUER0Mk9sRTc0NmtlLWx1V2pvRmxkc1NFa2s?oc=5",
+          "headline_tags": [],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "home": "lecce",
+      "away": "internazionale",
+      "league": "Serie A",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-18",
+      "home": "telstar",
+      "away": "willem ii",
+      "league": "Eredivisie",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Telstar vs Willem II Prediction, Correct Score & Betting Tips | Eredivisie - 懂球帝",
+          "source": "懂球帝",
+          "published_at": "2026-12-12T03:14:41+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aY1NGU2YyaFZXeWhhemliYnA1YVZGOU91anNZLS0wUjRhYTNyOHdyWnlWRzVVRW5DUElWSENUWU51NGxCdDJ4YjltTkpyc2dkN3dNUllKY3RZdw?oc=5",
+          "headline_tags": [],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "home": "amedspor",
+      "away": "goztepe",
+      "league": "Süper Lig",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-18",
+      "home": "kasimpasa",
+      "away": "fenerbahce",
+      "league": "Süper Lig",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-19",
+      "home": "brentford",
       "away": "newcastle united",
       "league": "Premier League",
       "headline_count": 0,
       "headlines": []
     },
     {
-      "date": "2026-12-12",
-      "home": "liverpool",
-      "away": "leeds united",
+      "date": "2026-12-19",
+      "home": "bournemouth",
+      "away": "coventry",
+      "league": "Premier League",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Bournemouth vs Coventry City Prediction, Stats & Lineups - Squawka",
+          "source": "Squawka",
+          "published_at": "2026-12-13T19:08:14+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQlBDajFnOXl4Y3NVaXc4TURmUHlkSjNDRHNyY3ZRazkweEQtSEt6QS1nSEcyTTFXTFhWcGtPbEJ5MUdFUDNWbEt4VVlZNTZWNUJxYWszRDRmMU5sQVE4ZEJPU1V1Q0ZQNklIT3N2OUpqSW1VVUU4VWF3TGlERnIxWG9vbC1HVG9KTFZrYTU5V0M5d2hudHVCRnNVdnlybnBQdllGcFNuNUFaUWNmTXJFN2lYdlk?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "home": "leeds united",
+      "away": "fulham",
       "league": "Premier League",
       "headline_count": 0,
       "headlines": []
     }
   ],
-  "errors": [
-    {
-      "home": "sevilla",
-      "away": "malaga",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "kasimpasa",
-      "away": "goztepe",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "hamburger",
-      "away": "schalke 04",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "elche",
-      "away": "sevilla",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "corum",
-      "away": "amedspor",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "manchester city",
-      "away": "chelsea",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }

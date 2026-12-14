@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-12-07T17:00:20.222492+00:00",
+  "run_utc": "2026-12-14T22:40:45.528679+00:00",
   "method": "At least 100 next-match chronological walk-forward tests; 2025/26 prehistory, 2026/27 out-of-sample. After each prediction error, adjust using past ONLY; same-day excluded.",
   "source_results": "https://github.com/openfootball (public domain)",
   "source_corners": "https://github.com/oladeeayo/open-matchday (informational non-commercial, attribution)",
   "training_matches": 2156,
-  "available_test_matches": 912,
-  "extra_current_matches_from_attributed_source": 912,
+  "available_test_matches": 965,
+  "extra_current_matches_from_attributed_source": 965,
   "iterations": 500,
   "final_temperature": 0.8875,
   "goal_factors": {
@@ -28,13 +28,13 @@
   },
   "improved_over_baseline_brier": true,
   "corners": {
-    "n": 651,
-    "brier": 0.23609,
-    "baseline_brier": 0.2421,
-    "mean_absolute_corner_error": 2.7,
-    "actual_over85_frequency": 0.618,
-    "predicted_over85_mean": 0.592,
-    "source_matches": 851,
+    "n": 716,
+    "brier": 0.2327,
+    "baseline_brier": 0.23929,
+    "mean_absolute_corner_error": 2.707,
+    "actual_over85_frequency": 0.63,
+    "predicted_over85_mean": 0.595,
+    "source_matches": 916,
     "examples": [
       {
         "date": "2026-08-28",
@@ -85,65 +85,65 @@
         "baseline_brier": 0.11704
       },
       {
-        "date": "2026-12-02",
-        "league": "Premier League",
-        "home": "liverpool",
-        "away": "sunderland",
-        "total_corners": 12,
+        "date": "2026-12-07",
+        "league": "La Liga",
+        "home": "sevilla",
+        "away": "malaga",
+        "total_corners": 9,
         "actual_over85": 1,
-        "pred_over85": 0.5726,
-        "pred_total": 9.36,
-        "brier": 0.18269,
-        "baseline_brier": 0.17627
+        "pred_over85": 0.5518,
+        "pred_total": 9.16,
+        "brier": 0.20089,
+        "baseline_brier": 0.17535
       },
       {
-        "date": "2026-12-02",
-        "league": "Premier League",
-        "home": "manchester city",
-        "away": "leeds united",
-        "total_corners": 10,
+        "date": "2026-12-07",
+        "league": "Serie A",
+        "home": "fiorentina",
+        "away": "cagliari",
+        "total_corners": 11,
         "actual_over85": 1,
-        "pred_over85": 0.5754,
-        "pred_total": 9.39,
-        "brier": 0.1803,
-        "baseline_brier": 0.17627
+        "pred_over85": 0.6505,
+        "pred_total": 10.19,
+        "brier": 0.12212,
+        "baseline_brier": 0.14317
       },
       {
-        "date": "2026-12-02",
-        "league": "Premier League",
-        "home": "newcastle united",
-        "away": "manchester united",
+        "date": "2026-12-07",
+        "league": "Serie A",
+        "home": "venezia",
+        "away": "sassuolo",
+        "total_corners": 11,
+        "actual_over85": 1,
+        "pred_over85": 0.6169,
+        "pred_total": 9.82,
+        "brier": 0.14674,
+        "baseline_brier": 0.14317
+      },
+      {
+        "date": "2026-12-07",
+        "league": "Süper Lig",
+        "home": "kasimpasa",
+        "away": "goztepe",
         "total_corners": 7,
         "actual_over85": 0,
-        "pred_over85": 0.6289,
-        "pred_total": 9.95,
-        "brier": 0.39555,
-        "baseline_brier": 0.33658
-      },
-      {
-        "date": "2026-12-03",
-        "league": "Premier League",
-        "home": "tottenham hotspur",
-        "away": "fulham",
-        "total_corners": 6,
-        "actual_over85": 0,
-        "pred_over85": 0.6707,
-        "pred_total": 10.43,
-        "brier": 0.4499,
-        "baseline_brier": 0.33958
+        "pred_over85": 0.6405,
+        "pred_total": 10.08,
+        "brier": 0.4102,
+        "baseline_brier": 0.35117
       }
     ],
     "warning": "Noncommercial attribution dataset; corner forecasts uncertain and do not imply positive betting value."
   },
-  "corner_records_matched": 851,
+  "corner_records_matched": 916,
   "corner_coverage_status": {
-    "Premier League": 130,
-    "Bundesliga": 99,
-    "La Liga": 141,
-    "Serie A": 130,
-    "Ligue 1": 108,
-    "Eredivisie": 126,
-    "Süper Lig": 117
+    "Premier League": 140,
+    "Bundesliga": 108,
+    "La Liga": 151,
+    "Serie A": 140,
+    "Ligue 1": 117,
+    "Eredivisie": 134,
+    "Süper Lig": 126
   },
   "calibration_bins": [
     {
