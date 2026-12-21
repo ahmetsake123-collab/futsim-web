@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-14T22:41:53.524913+00:00",
+  "created_utc": "2026-12-21T13:00:58.702859+00:00",
   "season_train": "2024-25",
   "season_test": "2025-26",
   "competitions": [
@@ -34,14 +34,14 @@
       "Şampiyonlar Ligi": 186
     },
     "independent_2026_27": {
-      "Premier League": 140,
-      "Bundesliga": 108,
-      "La Liga": 152,
-      "Serie A": 140,
-      "Ligue 1": 117,
-      "Eredivisie": 134,
-      "Süper Lig": 126,
-      "Şampiyonlar Ligi": 108
+      "Premier League": 150,
+      "Bundesliga": 117,
+      "La Liga": 162,
+      "Serie A": 150,
+      "Ligue 1": 126,
+      "Eredivisie": 142,
+      "Süper Lig": 135,
+      "Şampiyonlar Ligi": 114
     }
   },
   "complete_test_matches": 2549,
@@ -99,56 +99,56 @@
   },
   "independent_2026_27": {
     "baseline": {
-      "n": 1025,
-      "brier": 0.61074,
-      "log_loss": 1.01914,
-      "accuracy": 0.4946,
-      "correct": 507,
-      "over25_brier": 0.23626,
-      "btts_brier": 0.24183,
-      "home_goal_mae": 1.09011,
-      "away_goal_mae": 0.99829,
+      "n": 1096,
+      "brier": 0.61159,
+      "log_loss": 1.02032,
+      "accuracy": 0.4954,
+      "correct": 543,
+      "over25_brier": 0.23552,
+      "btts_brier": 0.24225,
+      "home_goal_mae": 1.08698,
+      "away_goal_mae": 1.00458,
       "corner_over85": {
-        "n": 775,
-        "correct": 476,
-        "wrong": 299,
-        "accuracy": 0.61419,
-        "actual_over85": 473,
-        "actual_under85": 302,
-        "actual_over85_rate": 0.61032,
-        "predicted_over85_count": 740,
-        "predicted_under85_count": 35,
-        "brier": 0.23546,
+        "n": 840,
+        "correct": 516,
+        "wrong": 324,
+        "accuracy": 0.61429,
+        "actual_over85": 514,
+        "actual_under85": 326,
+        "actual_over85_rate": 0.6119,
+        "predicted_over85_count": 802,
+        "predicted_under85_count": 38,
+        "brier": 0.23474,
         "coin_flip_brier": 0.25,
-        "majority_class_baseline_accuracy": 0.61032
+        "majority_class_baseline_accuracy": 0.6119
       }
     },
     "candidate": {
-      "n": 1025,
-      "brier": 0.61197,
-      "log_loss": 1.02047,
-      "accuracy": 0.4859,
-      "correct": 498,
-      "over25_brier": 0.23579,
-      "btts_brier": 0.2422,
-      "home_goal_mae": 1.08214,
-      "away_goal_mae": 1.00229,
+      "n": 1096,
+      "brier": 0.61381,
+      "log_loss": 1.02302,
+      "accuracy": 0.4854,
+      "correct": 532,
+      "over25_brier": 0.23521,
+      "btts_brier": 0.24276,
+      "home_goal_mae": 1.07938,
+      "away_goal_mae": 1.00893,
       "corner_over85": {
-        "n": 775,
-        "correct": 476,
-        "wrong": 299,
-        "accuracy": 0.61419,
-        "actual_over85": 473,
-        "actual_under85": 302,
-        "actual_over85_rate": 0.61032,
-        "predicted_over85_count": 740,
-        "predicted_under85_count": 35,
-        "brier": 0.23546,
+        "n": 840,
+        "correct": 516,
+        "wrong": 324,
+        "accuracy": 0.61429,
+        "actual_over85": 514,
+        "actual_under85": 326,
+        "actual_over85_rate": 0.6119,
+        "predicted_over85_count": 802,
+        "predicted_under85_count": 38,
+        "brier": 0.23474,
         "coin_flip_brier": 0.25,
-        "majority_class_baseline_accuracy": 0.61032
+        "majority_class_baseline_accuracy": 0.6119
       }
     },
-    "n": 1025
+    "n": 1096
   },
   "per_competition": {
     "Premier League": {

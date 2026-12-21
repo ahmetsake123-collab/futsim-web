@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-12-14T22:40:45.528679+00:00",
+  "run_utc": "2026-12-21T12:59:20.864690+00:00",
   "method": "At least 100 next-match chronological walk-forward tests; 2025/26 prehistory, 2026/27 out-of-sample. After each prediction error, adjust using past ONLY; same-day excluded.",
   "source_results": "https://github.com/openfootball (public domain)",
   "source_corners": "https://github.com/oladeeayo/open-matchday (informational non-commercial, attribution)",
   "training_matches": 2156,
-  "available_test_matches": 965,
-  "extra_current_matches_from_attributed_source": 965,
+  "available_test_matches": 1036,
+  "extra_current_matches_from_attributed_source": 1036,
   "iterations": 500,
   "final_temperature": 0.8875,
   "goal_factors": {
@@ -28,13 +28,13 @@
   },
   "improved_over_baseline_brier": true,
   "corners": {
-    "n": 716,
-    "brier": 0.2327,
-    "baseline_brier": 0.23929,
-    "mean_absolute_corner_error": 2.707,
-    "actual_over85_frequency": 0.63,
-    "predicted_over85_mean": 0.595,
-    "source_matches": 916,
+    "n": 836,
+    "brier": 0.22962,
+    "baseline_brier": 0.23646,
+    "mean_absolute_corner_error": 2.728,
+    "actual_over85_frequency": 0.639,
+    "predicted_over85_mean": 0.601,
+    "source_matches": 1036,
     "examples": [
       {
         "date": "2026-08-28",
@@ -43,9 +43,9 @@
         "away": "fortuna sittard",
         "total_corners": 9,
         "actual_over85": 1,
-        "pred_over85": 0.6174,
-        "pred_total": 9.82,
-        "brier": 0.14635,
+        "pred_over85": 0.6226,
+        "pred_total": 9.88,
+        "brier": 0.14243,
         "baseline_brier": 0.14619
       },
       {
@@ -57,7 +57,7 @@
         "actual_over85": 1,
         "pred_over85": 0.6565,
         "pred_total": 10.26,
-        "brier": 0.11797,
+        "brier": 0.118,
         "baseline_brier": 0.13796
       },
       {
@@ -67,9 +67,9 @@
         "away": "ado den haag",
         "total_corners": 14,
         "actual_over85": 1,
-        "pred_over85": 0.6181,
+        "pred_over85": 0.618,
         "pred_total": 9.83,
-        "brier": 0.14586,
+        "brier": 0.14589,
         "baseline_brier": 0.11704
       },
       {
@@ -79,71 +79,71 @@
         "away": "psv",
         "total_corners": 13,
         "actual_over85": 1,
-        "pred_over85": 0.597,
-        "pred_total": 9.61,
-        "brier": 0.16244,
+        "pred_over85": 0.6023,
+        "pred_total": 9.66,
+        "brier": 0.15818,
         "baseline_brier": 0.11704
       },
       {
-        "date": "2026-12-07",
-        "league": "La Liga",
-        "home": "sevilla",
-        "away": "malaga",
-        "total_corners": 9,
-        "actual_over85": 1,
-        "pred_over85": 0.5518,
-        "pred_total": 9.16,
-        "brier": 0.20089,
-        "baseline_brier": 0.17535
-      },
-      {
-        "date": "2026-12-07",
-        "league": "Serie A",
-        "home": "fiorentina",
-        "away": "cagliari",
-        "total_corners": 11,
-        "actual_over85": 1,
-        "pred_over85": 0.6505,
-        "pred_total": 10.19,
-        "brier": 0.12212,
-        "baseline_brier": 0.14317
-      },
-      {
-        "date": "2026-12-07",
+        "date": "2026-12-20",
         "league": "Serie A",
         "home": "venezia",
-        "away": "sassuolo",
-        "total_corners": 11,
-        "actual_over85": 1,
-        "pred_over85": 0.6169,
-        "pred_total": 9.82,
-        "brier": 0.14674,
-        "baseline_brier": 0.14317
+        "away": "monza",
+        "total_corners": 5,
+        "actual_over85": 0,
+        "pred_over85": 0.5724,
+        "pred_total": 9.36,
+        "brier": 0.32768,
+        "baseline_brier": 0.41271
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-20",
         "league": "Süper Lig",
-        "home": "kasimpasa",
-        "away": "goztepe",
-        "total_corners": 7,
-        "actual_over85": 0,
-        "pred_over85": 0.6405,
-        "pred_total": 10.08,
-        "brier": 0.4102,
-        "baseline_brier": 0.35117
+        "home": "besiktas",
+        "away": "caykur rizespor",
+        "total_corners": 11,
+        "actual_over85": 1,
+        "pred_over85": 0.5864,
+        "pred_total": 9.5,
+        "brier": 0.17103,
+        "baseline_brier": 0.18204
+      },
+      {
+        "date": "2026-12-20",
+        "league": "Süper Lig",
+        "home": "genclerbirligi",
+        "away": "corum",
+        "total_corners": 10,
+        "actual_over85": 1,
+        "pred_over85": 0.5696,
+        "pred_total": 9.33,
+        "brier": 0.18525,
+        "baseline_brier": 0.18204
+      },
+      {
+        "date": "2026-12-20",
+        "league": "Süper Lig",
+        "home": "samsunspor",
+        "away": "gaziantep",
+        "total_corners": 9,
+        "actual_over85": 1,
+        "pred_over85": 0.5864,
+        "pred_total": 9.5,
+        "brier": 0.17103,
+        "baseline_brier": 0.18204
       }
     ],
     "warning": "Noncommercial attribution dataset; corner forecasts uncertain and do not imply positive betting value."
   },
-  "corner_records_matched": 916,
+  "corner_records_matched": 1036,
   "corner_coverage_status": {
-    "Premier League": 140,
-    "Bundesliga": 108,
-    "La Liga": 151,
-    "Serie A": 140,
-    "Ligue 1": 117,
-    "Eredivisie": 134,
-    "Süper Lig": 126
+    "Premier League": 159,
+    "Bundesliga": 126,
+    "La Liga": 171,
+    "Serie A": 160,
+    "Ligue 1": 126,
+    "Eredivisie": 151,
+    "Süper Lig": 143
   },
   "calibration_bins": [
     {
@@ -419,10 +419,10 @@
         1.183
       ],
       "corner_over85": {
-        "predicted": 0.65267,
+        "predicted": 0.65755,
         "actual": 1,
         "total": 16,
-        "brier": 0.12064
+        "brier": 0.11727
       }
     },
     {
@@ -539,10 +539,10 @@
         1.153
       ],
       "corner_over85": {
-        "predicted": 0.64217,
+        "predicted": 0.65103,
         "actual": 1,
         "total": 10,
-        "brier": 0.12804
+        "brier": 0.12178
       }
     },
     {
@@ -569,10 +569,10 @@
         1.263
       ],
       "corner_over85": {
-        "predicted": 0.57682,
+        "predicted": 0.58382,
         "actual": 1,
         "total": 12,
-        "brier": 0.17908
+        "brier": 0.17321
       }
     },
     {
