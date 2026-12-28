@@ -1,39 +1,37 @@
 {
-  "fetched_at_utc": "2026-12-21T13:01:37.946406+00:00",
+  "fetched_at_utc": "2026-12-28T14:20:38.027506+00:00",
   "source": "Google News RSS search headlines",
   "usage": "News headlines are not validated articles. Never modify winning probabilities or claim verified injuries using headlines alone.",
-  "searched_matches": 13,
+  "searched_matches": 14,
   "results": [
     {
-      "date": "2026-12-21",
-      "home": "chelsea",
-      "away": "aston villa",
+      "date": "2026-12-29",
+      "home": "hull city",
+      "away": "leeds united",
       "league": "Premier League",
       "headline_count": 3,
       "headlines": [
         {
-          "headline": "Chelsea vs Aston Villa: Prediction, Tips and Odds | Premier League - TNT Sports",
-          "source": "TNT Sports",
-          "published_at": "2026-12-20T22:48:50+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWY0Ym1SUVZGcTA2M3JoVXJZWlZCczRDVzVib1BHa2oxdFRIbThZZkdUZ05nVy1Oa2Q3ZTNNU3VFNkYtdjRlRmZsOFNhTGtjMklDTTVtRUNINF9maDc0SnA0c2xRUDc0LXZ0MDN4YVRiZ1ZoczZrYnVxUFBKTjNmV3JxMHl1a2Z6c2JtQVlCU0JlRHNQTVE2dk5Tc0tYNEtuMktsNTAyeFY3eVdkOWRwdFJlWQ?oc=5",
+          "headline": "Dean Holden press conference: Hull City vs Leeds United - BBC",
+          "source": "BBC",
+          "published_at": "2026-12-28T13:07:40+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtZGlYRy1WdnNTX2p4SDRCRWVUb09CVnNKeEdna21oTHRHRUY3Y2hZdE5uTEZtRlIyZFNoZy1VSFhhOFJKd3l2SzROQmRaQlItdF9QbEZfRnl2eGsyRkVvV0NhRWl1a2hV?oc=5",
           "headline_tags": [],
           "verification": "headline_only_not_confirmed"
         },
         {
-          "headline": "Chelsea XI vs Aston Villa: Predicted lineup and confirmed team news - London Evening Standard",
-          "source": "London Evening Standard",
-          "published_at": "2026-12-20T02:52:01+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNUM1Q1QtNFJ2NllZTS1uYzFCU2VrRFM5LTlDbnV3X1RhUjJUWUgzNWhtUUJqZFZuYmw1VVYwN216VnF2alFtZ1hGT25VMEdyWVl5Sk9HNGJ6TFBWYlluRzVtRks1d1pUV3YzbVZ2NmUxMS16ZWhRMkNSZW1UNWVSZkUtSXltV1NwYmxNZGdVM2pLUG96SU1qbGVURVNtbnprbVpPYVkxUjhzN2RBTjJsVlk3MGRrOElJdmdlQXQtenpqLVlkMVZ2M2VFMFJQQV9MWTUwWWhPM0lycV85YWZmdk1rWTBRZkstRUd3?oc=5",
-          "headline_tags": [
-            "rotation"
-          ],
+          "headline": "Hull City facing major selection crisis for Leeds United clash on Tuesday - Hull Live",
+          "source": "Hull Live",
+          "published_at": "2026-12-27T05:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3N0MTM2RUNNRXF6TlZWc2FSaGlyVHRRaHBrSEF0eERRSUtMTTVjNGpaRzZOU0x1a2Q1WU8zYkFyMXNyREJieHFDb2V1YzZBWEpKendEZHoxZS1jaHFEZV8xd010NGs4N2ZBVk9oTGRSZ1puZVhadmlEZEU2VEl6SzVOME9UQ2VleEN0V3I2Z3A2dC1xYUZ4c3Y3VnZsMkRFdmpXNQ?oc=5",
+          "headline_tags": [],
           "verification": "headline_only_not_confirmed"
         },
         {
-          "headline": "Aston Villa predicted lineup vs. Chelsea: Nicolas Jackson plots old-club return - Sports Mole",
-          "source": "Sports Mole",
-          "published_at": "2026-12-19T22:51:28+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZFc0OU5yZFVjZUFSd1lHOTA1cWhoVEtFUFBMcUNPOW91UFRQMS1wbGpUVVZvU1p0WHlKNzNyTGpGNDZwTU5uZkVZcHRMX1Mzajh1eDVKWG5wdE1sOExXOC1iczBiSHJBRVJyT3ZIbVJDcDZHT2NOR2thaFE5anc4dUVLOTBPQzlwNzhselR6dEZUR19PbHRjSTc3M05hZzRaNFN2dmVQemRfN0d2WmtjVWt4Z2VrckEwTWR5UTEwc0V3d2Y5MXRxM3lMNWFoQWxhYThtWnhGUmo5N2dZQ0E?oc=5",
+          "headline": "Hull City vs Leeds United Prediction, Betting Tips, Odds & Lineups (29 Dec 2026) - FootballPredictions.com",
+          "source": "FootballPredictions.com",
+          "published_at": "2026-12-27T17:08:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObHVtVnFyZnI4bGp2MnZ4WW92cGxtcTRMS1FFZmlBSzN2NlZ4N2xBRFRJZ2dVUmRLRjJMV1oxaHU3TWp1SjBmcWpuY0x3XzZOZy1Bbm5ZRl92MWdyWWJONndjaWUtV0FISnQzSzBteHdkMVdicEVTYjFiZlE1WUV2MVZLSThVUnlRRVc3VnZPRl9zdDNIbklSTTNjX0gwR2pLRHpuZENCdGtxSU0zcXo2c1VWYW84NDRWRXFYNEJFZmJJYkk?oc=5",
           "headline_tags": [
             "rotation"
           ],
@@ -42,72 +40,232 @@
       ]
     },
     {
-      "date": "2026-12-26",
-      "home": "hull city",
+      "date": "2026-12-29",
+      "home": "tottenham hotspur",
+      "away": "brighton hove albion",
+      "league": "Premier League",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Preview: Tottenham Hotspur vs Brighton & Hove Albion - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-27T16:24:31+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa01MN18yNGFHSEx2VVpmMDdydW1ZNndURGZaZ0JkSjBXU0lXaHJxLXhGSXNLQnZKbldTeFU0Z1llWHVXd3YwMUtZandhUWR4UzNQejYtRmZZTTJLY2IxTW91REpwcWxJZUtPTHlNUTJsNWJhNktyU2pEOFc3RFBxWnpCU014dF9RUzVzN2NIV09fWF9oYTNLNlNHdmlDM2h0MGJNb2EtZWc1cEtDZGdR?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "home": "everton",
+      "away": "manchester city",
+      "league": "Premier League",
+      "headline_count": 5,
+      "headlines": [
+        {
+          "headline": "Everton v City: Gameweek 18 Scout Report - Manchester City FC",
+          "source": "Manchester City FC",
+          "published_at": "2026-12-28T14:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUQxcHRnRnpRMVduZXdiemxCdGpoSHFaWC1URkpmSTlxcURhd3FuV3JoYklvZ3hBcmZ1VlEtQU1XSHBHeDdWYXhmSlBUTmRLdm9xbmFxbXZMQktFcVFWTVdoTDdHX0RHVzk4UXU3NWs1QXRsWDA0WFlJdmNFZG1hdDR3TWM4UFE?oc=5",
+          "headline_tags": [],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Preview: Everton vs. Manchester City - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-27T18:01:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRTV2aXhsSGZnMEVWazlIYk9KbTZnUHh6eWo1YWk1TUJkVFdFaW5MSzIyelBNUmFtWTBsek51YmFkTTU1dUxvSVNEVmxqdVh0TGpTelc3WGY5cUJvNE1HdzJTMmh3bkxZcUdNU1M5d096eTF6XzZ6aDJWdk5VYWJrdGFsMUJMeEo3X1ZhWDZpd1JseVJJVHZLTXhXY3ZiZGliOVVXLXR2elZpWEF2ekdxLWZNNXYtTGZweGdITkc4cE9HLUU?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Everton vs Manchester City Prediction, Betting Tips, Lineups & Odds | 29 Dec 2026 - Sportsgambler",
+          "source": "Sportsgambler",
+          "published_at": "2026-12-28T13:57:54+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHVINTdhMWxnRWZrOGtfMWktaG5YU1lQZExBY2R1VlV6QW81ZFZqMlhmVVRoclFjREVBZzVVbnZldnl6Vm5MWHllNVVwVU9qUS1MNVJjM0NpX1Fja29GOUVPTHlFbWJDb0JMVkdtOWJsMUdrYy04dndGRThIX1lCdlFsWGpHWmtsX3hDZW5hd2tmRklORDN6cDkxcU1taDY1WGdSUlh2MzBhMWVNSlNEbE4yUVg?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Everton predicted XI vs Manchester City: Hayden Hackney axed as three changes made - Goodison News",
+          "source": "Goodison News",
+          "published_at": "2026-12-28T07:30:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNajRhQjBITl81b2c5NVllMFg1LWYtRF9Tend4RVE3OXBSclZOY3F5aVUxQTlLSlZEbHpsMnVMNDRLQUExVFVxTVNBTU8xekx4M2xPcmVNdnRHamZ3bWxEZGYxODNpV1VXOC1Rd0dUUW44d0JWUDVVY29kaWV5a3dFQzU1ZjFiSGd4cUQyT0ZoQ3dKaXNOY2kwZGdRVG1SN0lyMzZ1ZndsMTdMQ21YMFhLNHhFNUNCQzg?oc=5",
+          "headline_tags": [],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Predicted Starting XI: Everton vs Manchester City (Premier League) - City Xtra",
+          "source": "City Xtra",
+          "published_at": "2026-12-27T22:30:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWpOdms1b1J5WEdZSU5HQzVZNVhqRnRKS0RBNjVrUlZweWZFTkVXWGVmRzJhVTVoVGxkUVpPcWpXSl9YRE5aaTJBckxHeTF6S1hXWEJKRjNxamV1U2NJcEl2V1FZQUdzT0xuZHBmLS1idllWUjBiYWcwVzhHV3RrRF9Uc01vZjUtRGp6eUVpbzY0Mjl5MmtrTjd4Mk1kLTByNWc4?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "home": "coventry",
+      "away": "brentford",
+      "league": "Premier League",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Preview: Coventry City vs. Brentford - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-28T12:39:33+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRVdBT0dSSzk4eHdGM2s2czVyb2VNejRManIyZ3U4VzA1M0dFLUVQSmdEOHJfZ1VLaDVpdTJmQ0p4b1pIQWMwZExCVTl1YlVEZ1FHQkNKZEctUFNmbThPSGN5TVJ1RXVlWUlMdjFIcjNmQ040U3BuM0NBNEtUYUNfWmp4aEE1Q29GTV92UHFVbUtiQW9QTlpwaHpGOW83X1pWZzFRRzJkNFFqWjBnR2VGZFFGbFhWR2F6aDBRcFZDbUFVdldnS2ZsU0dUR1AtdElJZnpvQ1ZIWQ?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Coventry City vs Brentford Betting Tips: Prediction & Lineups - Squawka",
+          "source": "Squawka",
+          "published_at": "2026-12-27T16:26:55+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOel81Z3B3cjNFWHY1TnE3T0JzejNVdmF6RkVvdk9ldEpITkhweEpwaU54UGlqWTFlVmE1RGFCaF85SUFlemVfZVZ4OVJqVjZIWUhwOGRncG1sTU43Q2Z3aU1MSE5HQ3VpSkN4ZGFYRlIySjJ0YVl5Ymt6ckZrdjNfZVp5TnduWlVwOXQ1MG5EcXBwYzhaSXY3blZwc3FhRDN5anZZZEJsYklkZkkwRmZOemVR?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "home": "crystal palace",
+      "away": "bournemouth",
+      "league": "Premier League",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-30",
+      "home": "fulham",
+      "away": "arsenal",
+      "league": "Premier League",
+      "headline_count": 2,
+      "headlines": [
+        {
+          "headline": "Preview: Fulham vs Arsenal - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-28T10:45:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ05HVVNEV2ZGRXFPTDNqLVNuNnhySVdtU0xwX3diaTkxZ0c0Z0w1NzM3N0tETk01bUVqU1h0QlNfdXR6cTNFWTFrUUFaRWtwUWxvdmRiVXhKWmJZQW5Qdmp5SFBYeTFvbWMzZ29aQjR0Vnd3Yy03QUVLRFJ0UUZoRGktbXcyYkRRQkNQLTZhYXhkSjFaNm9mcmtCX0RCak5yLU5xYXVPeWQtcXFUelR5Qjln?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        },
+        {
+          "headline": "Arsenal XI vs Fulham: Confirmed team news, predicted lineup, injury latest for Premier League - Yahoo Sports",
+          "source": "Yahoo Sports",
+          "published_at": "2026-12-28T13:05:37+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXBZek1wSHJqYXkyMUFqczZpYnNIdGkyVkpxNmx6a2RNN3dqZFgzUmNjYTlQank5Zk9HOUQ1dDh4QUdfbFM2VnpmQkprZTZTZTNITDN1VUY1MXZZN1BiRHZjeFFGVFJBZlVEekhDb1Vrc1Mtc01QOWtTX1hMNVUtQW9ockhuUQ?oc=5",
+          "headline_tags": [
+            "injury",
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "home": "manchester united",
+      "away": "sunderland",
+      "league": "Premier League",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2026-12-30",
+      "home": "newcastle united",
+      "away": "nottingham forest",
+      "league": "Premier League",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Preview: Newcastle United vs Nottingham Forest - prediction, team news, lineups - Sports Mole",
+          "source": "Sports Mole",
+          "published_at": "2026-12-28T11:48:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEdDWTZLVlVZYlozbkJYajg3QTl5MGpqc3l0TnA2b1dNVzdOMU5mOUdSYUMzamc2ak0xYnYwcHo0aFN6T3E4bUNnY3JtUmVnZF9paVh6WXdjQVpXWm5VUHdiR3JVNEd2RExuaUUyS0duNWZ4TDRxakc3b0pnUWYzeW9SeVdPTEp4NlhjTTFWZjdhUEVBRjZvdzNub1lTd1djTnZJWkI2a3A0Tm1FY01oc3VqQncyUFVCRVRyaENoMzJTOW1xRlNRdQ?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "home": "aston villa",
       "away": "liverpool",
       "league": "Premier League",
       "headline_count": 0,
       "headlines": []
     },
     {
-      "date": "2026-12-27",
-      "home": "coventry",
+      "date": "2026-12-30",
+      "home": "ipswich",
       "away": "chelsea",
+      "league": "Premier League",
+      "headline_count": 1,
+      "headlines": [
+        {
+          "headline": "Chelsea XI vs Ipswich: Confirmed team news and predicted lineup - London Evening Standard",
+          "source": "London Evening Standard",
+          "published_at": "2026-12-28T13:40:34+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZjlLalc4UnNwcmZleWQ0djhiSGFQQ1dGQ1oxLVNMNFBFV3ctVVNXWl9VckoyWXg1YU9WWFRWQjVKT1lORFBIN21rSF9OMmxoZk42X0RjQW4tTTRvLUViVFJ0cl9pVVBEM3BuOWtGM2MtWFZBcGVBSEs0YzFfcUNPOC1FaGh4aFB6SDlKT0RvM2NoS1drSTFpQWlaLU5EVnhPQWgwRU4yY0o4X280SVVHUG44aW5MNjVTRUFvaGpCdnRtUW03em5HSnJwclVwLUF0dnloYmNEQzBfTFNLaVpQMlZjNzl4UQ?oc=5",
+          "headline_tags": [
+            "rotation"
+          ],
+          "verification": "headline_only_not_confirmed"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "home": "leeds united",
+      "away": "everton",
+      "league": "Premier League",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2027-01-02",
+      "home": "brighton hove albion",
+      "away": "manchester united",
+      "league": "Premier League",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2027-01-02",
+      "home": "arsenal",
+      "away": "ipswich",
+      "league": "Premier League",
+      "headline_count": 0,
+      "headlines": []
+    },
+    {
+      "date": "2027-01-02",
+      "home": "brentford",
+      "away": "crystal palace",
       "league": "Premier League",
       "headline_count": 0,
       "headlines": []
     }
   ],
-  "errors": [
-    {
-      "home": "athletic club",
-      "away": "real betis",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "trabzonspor",
-      "away": "kocaelispor",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "aston villa",
-      "away": "leeds united",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "everton",
-      "away": "sunderland",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "fulham",
-      "away": "brighton hove albion",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "ipswich",
-      "away": "brentford",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "tottenham hotspur",
-      "away": "bournemouth",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "newcastle united",
-      "away": "manchester city",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "manchester united",
-      "away": "nottingham forest",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "home": "crystal palace",
-      "away": "arsenal",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }

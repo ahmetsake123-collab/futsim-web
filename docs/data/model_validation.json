@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-12-21T12:59:20.864690+00:00",
+  "run_utc": "2026-12-28T14:18:18.760162+00:00",
   "method": "At least 100 next-match chronological walk-forward tests; 2025/26 prehistory, 2026/27 out-of-sample. After each prediction error, adjust using past ONLY; same-day excluded.",
   "source_results": "https://github.com/openfootball (public domain)",
   "source_corners": "https://github.com/oladeeayo/open-matchday (informational non-commercial, attribution)",
   "training_matches": 2156,
-  "available_test_matches": 1036,
-  "extra_current_matches_from_attributed_source": 1036,
+  "available_test_matches": 1049,
+  "extra_current_matches_from_attributed_source": 1049,
   "iterations": 500,
   "final_temperature": 0.8875,
   "goal_factors": {
@@ -28,13 +28,13 @@
   },
   "improved_over_baseline_brier": true,
   "corners": {
-    "n": 836,
-    "brier": 0.22962,
-    "baseline_brier": 0.23646,
-    "mean_absolute_corner_error": 2.728,
-    "actual_over85_frequency": 0.639,
-    "predicted_over85_mean": 0.601,
-    "source_matches": 1036,
+    "n": 849,
+    "brier": 0.22944,
+    "baseline_brier": 0.2362,
+    "mean_absolute_corner_error": 2.721,
+    "actual_over85_frequency": 0.64,
+    "predicted_over85_mean": 0.602,
+    "source_matches": 1049,
     "examples": [
       {
         "date": "2026-08-28",
@@ -85,65 +85,65 @@
         "baseline_brier": 0.11704
       },
       {
-        "date": "2026-12-20",
-        "league": "Serie A",
-        "home": "venezia",
-        "away": "monza",
-        "total_corners": 5,
-        "actual_over85": 0,
-        "pred_over85": 0.5724,
-        "pred_total": 9.36,
-        "brier": 0.32768,
-        "baseline_brier": 0.41271
-      },
-      {
-        "date": "2026-12-20",
-        "league": "Süper Lig",
-        "home": "besiktas",
-        "away": "caykur rizespor",
-        "total_corners": 11,
-        "actual_over85": 1,
-        "pred_over85": 0.5864,
-        "pred_total": 9.5,
-        "brier": 0.17103,
-        "baseline_brier": 0.18204
-      },
-      {
-        "date": "2026-12-20",
-        "league": "Süper Lig",
-        "home": "genclerbirligi",
-        "away": "corum",
-        "total_corners": 10,
-        "actual_over85": 1,
-        "pred_over85": 0.5696,
-        "pred_total": 9.33,
-        "brier": 0.18525,
-        "baseline_brier": 0.18204
-      },
-      {
-        "date": "2026-12-20",
-        "league": "Süper Lig",
-        "home": "samsunspor",
-        "away": "gaziantep",
+        "date": "2026-12-26",
+        "league": "Premier League",
+        "home": "tottenham hotspur",
+        "away": "bournemouth",
         "total_corners": 9,
         "actual_over85": 1,
-        "pred_over85": 0.5864,
-        "pred_total": 9.5,
-        "brier": 0.17103,
-        "baseline_brier": 0.18204
+        "pred_over85": 0.6359,
+        "pred_total": 10.02,
+        "brier": 0.13259,
+        "baseline_brier": 0.15073
+      },
+      {
+        "date": "2026-12-27",
+        "league": "Premier League",
+        "home": "coventry",
+        "away": "chelsea",
+        "total_corners": 6,
+        "actual_over85": 0,
+        "pred_over85": 0.6209,
+        "pred_total": 9.86,
+        "brier": 0.38557,
+        "baseline_brier": 0.38622
+      },
+      {
+        "date": "2026-12-27",
+        "league": "Premier League",
+        "home": "crystal palace",
+        "away": "arsenal",
+        "total_corners": 10,
+        "actual_over85": 1,
+        "pred_over85": 0.6726,
+        "pred_total": 10.45,
+        "brier": 0.10722,
+        "baseline_brier": 0.14329
+      },
+      {
+        "date": "2026-12-27",
+        "league": "Premier League",
+        "home": "manchester united",
+        "away": "nottingham forest",
+        "total_corners": 9,
+        "actual_over85": 1,
+        "pred_over85": 0.5996,
+        "pred_total": 9.63,
+        "brier": 0.16029,
+        "baseline_brier": 0.14329
       }
     ],
     "warning": "Noncommercial attribution dataset; corner forecasts uncertain and do not imply positive betting value."
   },
-  "corner_records_matched": 1036,
+  "corner_records_matched": 1049,
   "corner_coverage_status": {
-    "Premier League": 159,
+    "Premier League": 170,
     "Bundesliga": 126,
-    "La Liga": 171,
+    "La Liga": 172,
     "Serie A": 160,
     "Ligue 1": 126,
     "Eredivisie": 151,
-    "Süper Lig": 143
+    "Süper Lig": 144
   },
   "calibration_bins": [
     {
